@@ -1,6 +1,6 @@
 # Preconditions:
 
-- newer version of the Firfox of Chrome browser
+- newer version of the Firefox of Chrome browser
 - keyboard
 - mouse
 
