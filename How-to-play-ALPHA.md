@@ -6,7 +6,7 @@
 
 # Usage:
 
-- go to http://chuck.fuuuuu.de
+- go to XXX
 - add your nickname, would be cool if we could map them
   to real life names
 - click on the Dungeon channel
