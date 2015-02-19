@@ -1,12 +1,10 @@
-# How to play Chuck
-
-## Preconditions:
+# Preconditions:
 
 - newer version of the Firfox of Chrome browser
 - keyboard
 - mouse
 
-## Usage:
+# Usage:
 
 - go to http://chuck.fuuuuu.de
 - add your nickname, would be cool if we could map them
